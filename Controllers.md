@@ -1,7 +1,10 @@
+Extend your controller with Dhh::Controller. And you will get the route called https://base_url/controller_name/action_name
+
 ``` ruby
-class QuotesController < Dhh::Controller
+class HelloController < Dhh::Controller
+  # this will be https://base_url/hello/index
   def index
-    render :a_quote, noun: :winking
+    render :index, noun: :unicorn
   end
   
   # dump_controller which show rack content
