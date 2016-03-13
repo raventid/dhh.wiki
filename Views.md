@@ -7,7 +7,7 @@ Controller:
 
 ```ruby
 # app/controllers/hello_controller.rb
-class QuotesController < Dhh::Controller
+class HelloController < Dhh::Controller
   def index
     render :index, noun: :unicorn
   end
