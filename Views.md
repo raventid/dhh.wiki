@@ -16,7 +16,7 @@ end
 
 View:
 
-```ruby
+```html
 # app/views/hello/index.html.erb
 <h1>This is my <%= unicorn %></h1>
 ```
